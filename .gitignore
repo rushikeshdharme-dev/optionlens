@@ -1,0 +1,14 @@
+node_modules
+dist
+.next
+coverage
+*.tsbuildinfo
+postgres-data
+mongo-data
+
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
